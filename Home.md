@@ -1,1 +1,3 @@
-Welcome to the blok_tech wiki!
+# week 1
+## the beginning (of my death)
+
