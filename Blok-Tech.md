@@ -34,9 +34,22 @@ Bij alle 4 de job stories heb ik een aantal requirements bedacht:
 2. Er moet een chatbot komen zodat als je geen leuke mensen tegen komt, je alsnog gezellig kan kletsen
 3. Je moet snel een gesprek kunnen starten zonder te veel schermen door te gaan
 
+### Artikels
+Ik heb de artikels gelezen en bekeken en hier heb ik het volgende van geleerd:
+
 # Week 2
 ## we must continue
 ### Wireframes
 Om het concept meer vorm te geven heb ik eerst lo-fi wireframes gemaakt en daarna deze uitgewerkt en uitgebreid in XD tot hi-fi schermen.
 image image image image image
 Hierna heb ik een beginnetje gemaakt aan een aantal HTML / CSS pagina's, nog niet alle schermen hebben een eigen pagina. Ook heb ik express toegevoegd in een JS bestand en wat gekloot met routing en dat soort dingen. 
+
+### Artikels
+Ik heb de artikels gelezen en bekeken en hier heb ik het volgende van geleerd:
+
+# Week 3
+## Research
+
+## Linting
+
+## Build
