@@ -52,5 +52,6 @@ Ik heb de artikels gelezen en bekeken en hier heb ik het volgende van geleerd:
 Ik heb wat research gedaan naar thema's, extensions en instelling in VS Code Studio. Ik heb een nieuw thema geïnstalleerd die wat mooiere kleuren heeft en die ik fijn vind werken. Ik heb geen extra extensions toegevoegd want ik gebruik nu Live Server en Beautify en die vind ik eigenlijk wel voldoende. Ik kwam geen andere leuke dingen tegen. 
 
 # Linting
-
+Ik kwam ESLint al tegen toen ik extensies ging zoeken net en tijdens de uitleg in de les, deze heb ik dan ook maar gedownload. Ik kreeg gelijk de 'error' dat require het niet meer deed, ik heb toen wat in de env gezet van het eslintrc.js bestand en dat was toen gefixd.
+Het zoeken en gebruiken van een formatter vond ik toch
 # Build
