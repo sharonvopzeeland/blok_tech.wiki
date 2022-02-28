@@ -48,8 +48,8 @@ Hierna heb ik een beginnetje gemaakt aan een aantal HTML / CSS pagina's, nog nie
 Ik heb de artikels gelezen en bekeken en hier heb ik het volgende van geleerd:
 
 # Week 3
-## Research
+# Research
 
-## Linting
+# Linting
 
-## Build
+# Build
