@@ -49,6 +49,7 @@ Ik heb de artikels gelezen en bekeken en hier heb ik het volgende van geleerd:
 
 # Week 3
 # Research
+Ik heb wat research gedaan naar thema's, extensions en instelling in VS Code Studio. Ik heb een nieuw thema geïnstalleerd die wat mooiere kleuren heeft en die ik fijn vind werken. Ik heb geen extra extensions toegevoegd want ik gebruik nu Live Server en Beautify en die vind ik eigenlijk wel voldoende. Ik kwam geen andere leuke dingen tegen. 
 
 # Linting
 
