@@ -1,25 +1,25 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Ideas & Concept](https://github.com/sharonvopzeeland/blok-tech/wiki/concept)
+* [Job Stories](https://github.com/sharonvopzeeland/blok-tech/wiki/story)
+* [Requirements](https://github.com/sharonvopzeeland/blok-tech/wiki/requirements)
+* [Interface](https://github.com/sharonvopzeeland/blok-tech/wiki/interface)
+* [Design & Styling](https://github.com/sharonvopzeeland/blok-tech/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Version Control](https://github.com/sharonvopzeeland/blok-tech/wiki/git)
+* [Text Editor](https://github.com/sharonvopzeeland/blok-tech/wiki/editor)
+* [Command Line](https://github.com/sharonvopzeeland/blok-tech/wiki/cli)
+* [Coding standards](https://github.com/sharonvopzeeland/blok-tech/wiki/standards)
+* [Linters](https://github.com/cmda-bt/sharonvopzeeland/blok-tech/wiki/linters)
+* [Deployment](https://github.com/csharonvopzeeland/blok-tech/wiki/deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](https://github.com/sharonvopzeeland/blok-tech/wiki/templating)
+* [Database structure](https://github.com/sharonvopzeeland/blok-tech/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/sharonvopzeeland/blok-tech/wiki/javascript)
+* [Component](https://github.com/sharonvopzeeland/blok-tech/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/sharonvopzeeland/blok-tech/wiki/feedback)
+* [Progress](https://github.com/sharonvopzeeland/blok-tech/wiki/progress)
+* [Resources](https://github.com/sharonvopzeeland/blok-tech/wiki/resources)
