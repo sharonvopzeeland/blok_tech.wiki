@@ -1,6 +1,6 @@
 ## Concept
-* [Ideas & Concept](https://github.com/sharonvopzeeland/blok-tech/wiki/concept)
-* [Job Stories](https://github.com/sharonvopzeeland/blok-tech/wiki/story)
+* [Ideas & Concept](https://github.com/sharonvopzeeland/blok_tech/wiki/concept)
+* [Job Stories](https://github.com/sharonvopzeeland/blok_tech/wiki/story)
 * [Requirements](https://github.com/sharonvopzeeland/blok-tech/wiki/requirements)
 * [Interface](https://github.com/sharonvopzeeland/blok-tech/wiki/interface)
 * [Design & Styling](https://github.com/sharonvopzeeland/blok-tech/wiki/design)
