@@ -1,1 +1,1 @@
-Wiki for Blok Tech | YOUR_NAME | YOUR_CLASS |
+wiki for blok tech | sharon van opzeeland | tech-3 |
