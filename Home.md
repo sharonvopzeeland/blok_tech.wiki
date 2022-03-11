@@ -1,3 +1,5 @@
+![logo2.png]
+
 
 # Dag hallo, welkom bij mijn wiki! ✨
 
