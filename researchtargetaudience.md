@@ -28,4 +28,4 @@ Deze punten neem ik verder mee in het proces van mijn concept.
 ***
 
 
-Lees verder bij [Job Stories](https://github.com/sharonvopzeeland/blok_tech/wiki/story) of bij [requirements](https://github.com/sharonvopzeeland/blok_tech/wiki/requirements)
+Lees verder bij [Job Stories](https://github.com/sharonvopzeeland/blok_tech/wiki/story) of bij [Requirements](https://github.com/sharonvopzeeland/blok_tech/wiki/requirements)
