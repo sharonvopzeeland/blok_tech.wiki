@@ -17,8 +17,8 @@
 * [✍️ Text Editor](https://github.com/sharonvopzeeland/blok_tech/wiki/editor)
 * [💻 Command Line](https://github.com/sharonvopzeeland/blok_tech/wiki/cli)
 * [Coding standards](https://github.com/sharonvopzeeland/blok_tech/wiki/standards)
-* [Linters](https://github.com/cmda-bt/sharonvopzeeland/blok_tech/wiki/linters)
-* [Deployment](https://github.com/csharonvopzeeland/blok_tech/wiki/deployment)
+* [Linters](https://github.com/sharonvopzeeland/blok_tech/wiki/linters)
+* [Deployment](https://github.com/sharonvopzeeland/blok_tech/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/sharonvopzeeland/blok_tech/wiki/templating)
