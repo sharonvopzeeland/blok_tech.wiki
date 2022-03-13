@@ -1,10 +1,15 @@
 ## Concept
-* [Ideas & Concept](https://github.com/sharonvopzeeland/blok_tech/wiki/concept)
-* [Research Target Audience](https://github.com/sharonvopzeeland/blok_tech/wiki/researchtargetaudience)
-* [Job Stories](https://github.com/sharonvopzeeland/blok_tech/wiki/story)
-* [Requirements](https://github.com/sharonvopzeeland/blok_tech/wiki/requirements)
-* [Interface](https://github.com/sharonvopzeeland/blok_tech/wiki/interface)
-* [Design & Styling](https://github.com/sharonvopzeeland/blok_tech/wiki/design)
+* [💡 Ideas & Concept](https://github.com/sharonvopzeeland/blok_tech/wiki/concept)
+* [🎯 Research Target Audience](https://github.com/sharonvopzeeland/blok_tech/wiki/researchtargetaudience)
+* [📄 Job Stories](https://github.com/sharonvopzeeland/blok_tech/wiki/story)
+* [📝 Requirements](https://github.com/sharonvopzeeland/blok_tech/wiki/requirements)
+* [📱 Interface](https://github.com/sharonvopzeeland/blok_tech/wiki/interface)
+* [👩‍🎨 Design & Styling](https://github.com/sharonvopzeeland/blok_tech/wiki/design)
+
+## Recap
+* [1️⃣e Week](https://github.com/sharonvopzeeland/blok_tech/wiki/week1)
+* [1️⃣e Week](https://github.com/sharonvopzeeland/blok_tech/wiki/week1)
+* [1️⃣e Week](https://github.com/sharonvopzeeland/blok_tech/wiki/week1)
 
 ## Configuration
 * [Version Control](https://github.com/sharonvopzeeland/blok_tech/wiki/git)
@@ -13,9 +18,11 @@
 * [Coding standards](https://github.com/sharonvopzeeland/blok_tech/wiki/standards)
 * [Linters](https://github.com/cmda-bt/sharonvopzeeland/blok_tech/wiki/linters)
 * [Deployment](https://github.com/csharonvopzeeland/blok_tech/wiki/deployment)
+
 ## Server-side
 * [Templating engine](https://github.com/sharonvopzeeland/blok_tech/wiki/templating)
 * [Database structure](https://github.com/sharonvopzeeland/blok_tech/wiki/database)
+
 ## Client-side
 * [JavaScript concepts](https://github.com/sharonvopzeeland/blok_tech/wiki/javascript)
 * [Component](https://github.com/sharonvopzeeland/blok_tech/wiki/component)
