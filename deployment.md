@@ -24,4 +24,5 @@ Ook DigitalOcean is een hosting service, hier zit wel een prijs aan en is lastig
 
 ### Bronnen:
 https://www.capterra.nl/reviews/158191/heroku
+
 https://hostingvictory.com/nl/reviews/digitalocean/
