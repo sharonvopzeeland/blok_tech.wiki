@@ -6,7 +6,7 @@ Dit waren de kleuren:
 
 Zie hier de 3 verschillende versie met bovenstaande kleuren:
 
-<img src="https://user-images.githubusercontent.com/94179710/158054268-7fcfcb77-356e-4cbc-96a7-514378a1a9c4.png" width="280" height="auto"/>
+<img src="https://user-images.githubusercontent.com/94179710/158054268-7fcfcb77-356e-4cbc-96a7-514378a1a9c4.png" width="850" height="auto"/>
 
 
 
