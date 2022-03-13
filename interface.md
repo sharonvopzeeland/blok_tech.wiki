@@ -9,11 +9,11 @@ Ik begon eerst met schetsen, het zijn snelle schetsen maar het geeft wel een bee
 In XD heb ik mijn geschetste wireframes nagemaakt en verbeterd. Ik heb een bijpassende kleur gevonden en een simpele lettertype gebruikt. Ik heb rekening gehouden met mijn resultaten uit het onderzoek. Grote knoppen, weinig tekst en een simpele flow.
 De gehele flow:
 
-<img src="https://user-images.githubusercontent.com/94179710/158053801-2704e24d-bf6d-4997-b0ec-ac2ecbb59776.png" width="500" height="auto"/>
+<img src="https://user-images.githubusercontent.com/94179710/158053801-2704e24d-bf6d-4997-b0ec-ac2ecbb59776.png" width="800" height="auto"/>
 
 De 3 schermen die ik ga uitwerken:
 
-<img src="https://user-images.githubusercontent.com/94179710/158053811-a0b792cd-6a96-44d5-bc8f-e789286c6f6d.png" width="600" height="auto"/>
+<img src="https://user-images.githubusercontent.com/94179710/158053811-a0b792cd-6a96-44d5-bc8f-e789286c6f6d.png" width="800" height="auto"/>
 
 
 ***
