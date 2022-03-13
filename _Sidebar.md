@@ -16,12 +16,12 @@
 * [🤖 Version Control](https://github.com/sharonvopzeeland/blok_tech/wiki/git)
 * [✍️ Text Editor](https://github.com/sharonvopzeeland/blok_tech/wiki/editor)
 * [💻 Command Line](https://github.com/sharonvopzeeland/blok_tech/wiki/cli)
-* [Coding standards](https://github.com/sharonvopzeeland/blok_tech/wiki/standards)
-* [Linters](https://github.com/sharonvopzeeland/blok_tech/wiki/linters)
-* [Deployment](https://github.com/sharonvopzeeland/blok_tech/wiki/deployment)
+* [🗿 Coding standards](https://github.com/sharonvopzeeland/blok_tech/wiki/standards)
+* [❌ Linters](https://github.com/sharonvopzeeland/blok_tech/wiki/linters)
+* [🔎 Deployment](https://github.com/sharonvopzeeland/blok_tech/wiki/deployment)
 
 ## Server-side
-* [Templating engine](https://github.com/sharonvopzeeland/blok_tech/wiki/templating)
+* [👷‍♀️ Templating engine](https://github.com/sharonvopzeeland/blok_tech/wiki/templating)
 * [Database structure](https://github.com/sharonvopzeeland/blok_tech/wiki/database)
 
 ## Client-side
