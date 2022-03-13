@@ -11,3 +11,7 @@ Je kan dit ook via een CLI doen, dat is een interface en geeft visueel weer wat 
 
 ### Branches
 Ook heb je op Github iets dat branches heet. Dat zijn eigenlijk verschillende takken van je repo. Als individu heb ik dit niet gebruikt want ik hoefde niks van iemand anders te mergen (het ophalen van bestanden en deze met andere te overwriten). Het lijkt mij wel handig om dit te gebruiken als we straks in teamverband te werk gaan.
+
+
+***
+Om te lezen hoe een Text Editor werkt en wat ik gebruik, ga naar [Text Editor](https://github.com/sharonvopzeeland/blok_tech/wiki/editor)
