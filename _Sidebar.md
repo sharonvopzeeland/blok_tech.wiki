@@ -1,5 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/sharonvopzeeland/blok_tech/wiki/concept)
+* [Research Target Audience](https://github.com/sharonvopzeeland/blok_tech/wiki/researchtargetaudience)
 * [Job Stories](https://github.com/sharonvopzeeland/blok_tech/wiki/story)
 * [Requirements](https://github.com/sharonvopzeeland/blok_tech/wiki/requirements)
 * [Interface](https://github.com/sharonvopzeeland/blok_tech/wiki/interface)
