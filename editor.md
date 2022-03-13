@@ -18,4 +18,4 @@ Zo ziet mijn editor er nu uit:
 
 ***
 
-Voor alle commands die ik gebruikt heb, ga naar [Command Line](https://github.com/sharonvopzeeland/blok_tech/wiki/command)
+Voor alle commands die ik gebruikt heb, ga naar [Command Line](https://github.com/sharonvopzeeland/blok_tech/wiki/cli)
