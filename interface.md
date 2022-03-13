@@ -4,6 +4,7 @@ Om mijn concept te visualiseren heb ik wireframes gemaakt van de gehele app die 
 ### Lo-fi wireframes
 Ik begon eerst met schetsen, het zijn snelle schetsen maar het geeft wel een beeld en een opstapje om straks aan de Hi-fi schermen te beginnen. Ik had al een aantal ideeën in mijn hoofd die ik er graag in wilde. Deze heb ik hier ook in verwerkt.
 
+<img src="https://user-images.githubusercontent.com/94179710/158053958-335b5c80-9500-4420-86e3-934b829e3691.jpeg" width="800" height="auto"/>
 
 ### Hi-fi wireframes
 In XD heb ik mijn geschetste wireframes nagemaakt en verbeterd. Ik heb een bijpassende kleur gevonden en een simpele lettertype gebruikt. Ik heb rekening gehouden met mijn resultaten uit het onderzoek. Grote knoppen, weinig tekst en een simpele flow.
