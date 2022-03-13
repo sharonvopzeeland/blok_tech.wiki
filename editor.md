@@ -1,4 +1,4 @@
-# Text Editor
+# ✍️ Text Editor
 Als Text Editor gebruik ik Visual Studio Code. Hierin schrijf ik mijn HTML, CSS en JS. En natuurlijk alle andere bestanden. Het is een handige app die veel extensies en thema's heeft. Ik heb wat onderzoek gedaan naar de thema's. Ik gebruikte al een aantal extensies waar ik straks verdere uitleg over ga geven.
 
 ### Thema
@@ -15,3 +15,7 @@ Ik gebruik de volgende extensies:
 Zo ziet mijn editor er nu uit:
 ![Schermafbeelding 2022-03-13 om 11 50 53 AM](https://user-images.githubusercontent.com/94179710/158056088-0dc2697e-fe60-4eaa-adaf-94ed8b1c5df9.png)
 
+
+***
+
+Voor alle commands die ik gebruikt heb, ga naar [Command Line](https://github.com/sharonvopzeeland/blok_tech/wiki/command)
