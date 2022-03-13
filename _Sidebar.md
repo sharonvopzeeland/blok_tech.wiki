@@ -13,9 +13,9 @@
 * [🌧 Week 4](https://github.com/sharonvopzeeland/blok_tech/wiki/week4)
 
 ## Configuration
-* [Version Control](https://github.com/sharonvopzeeland/blok_tech/wiki/git)
-* [Text Editor](https://github.com/sharonvopzeeland/blok_tech/wiki/editor)
-* [Command Line](https://github.com/sharonvopzeeland/blok_tech/wiki/cli)
+* [🤖 Version Control](https://github.com/sharonvopzeeland/blok_tech/wiki/git)
+* [✍️ Text Editor](https://github.com/sharonvopzeeland/blok_tech/wiki/editor)
+* [💻 Command Line](https://github.com/sharonvopzeeland/blok_tech/wiki/cli)
 * [Coding standards](https://github.com/sharonvopzeeland/blok_tech/wiki/standards)
 * [Linters](https://github.com/cmda-bt/sharonvopzeeland/blok_tech/wiki/linters)
 * [Deployment](https://github.com/csharonvopzeeland/blok_tech/wiki/deployment)
