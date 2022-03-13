@@ -15,3 +15,17 @@ Ook deze app heeft een simpele interface. Ouderen lezen vaak meer dan jongeren e
 
 bron: [Fonearena](https://www.fonearena.com/blog/255736/apple-books-ibooks-ios-12.html)
 
+## Conclusie
+Na dit onderzoek ben ik tot de conclusie gekomen dat:
+* Een simpele interface gebruiken
+* Niet veel heftige kleuren
+* Grote knoppen
+* Weinig tekst
+* Laat de details zo veel mogelijk weg
+
+Deze punten neem ik verder mee in het proces van mijn concept.
+
+***
+
+
+Lees verder bij 
