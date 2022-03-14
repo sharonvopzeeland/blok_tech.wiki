@@ -13,3 +13,5 @@ Ik zal wat meer uitleg geven over wat de packages doen. Want ik heb niet alleen 
 
 **gulp-nodemon:** dit werkte helaas niet maar eigenlijk zou ik met nodemon ook gulp.task moeten laten werken. Als ik mijn css bestanden opsloeg, 'restarte' mijn pagina's wel gelijk. Maar met de code `gulp` en cmd + R in de browser was het ook geen probleem en werkte dit ook.
 
+### Probleem met Heroku
+Toen ik mijn server live ging zetten op Heroku kwam ik achter een error.. Hij kon mijn gulp-nodemon packages niet vinden terwijl deze gewoon bij mij dependencies stond. Robert heeft een aantal mogelijke oplossingen geprobeerd maar kwam er moeilijk uit. Uiteindelijk is het wel gelukt! Alleen wel met code stukjes die ik niet goed begrijp, maar het werkt :)
