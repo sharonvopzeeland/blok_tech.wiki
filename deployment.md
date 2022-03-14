@@ -3,6 +3,7 @@ Je site online zetten zodat iedereen het kan zien is wel handig, dat doe je met 
 
 ### Heroku
 Heroku is een hosting service, deze maakt het gemakkelijk om jouw website toegankelijk te maken. Er is een gratis optie maar je moet soms een klein bedrag betalen.
+
 **Voordelen:**
 * Makkelijk voor nieuwe en minder ervaren gebruikers
 * Zelf niks onderhouden
@@ -18,6 +19,7 @@ Ik ga dus Heroku gebruiken, ik heb ook rondgevraagd bij andere klasgenoten en oo
 
 ### DigitialOcean
 Ook DigitalOcean is een hosting service, hier zit wel een prijs aan en is lastiger te begrijpen.
+
 **Voordelen:**
 * Is flexibel
 
