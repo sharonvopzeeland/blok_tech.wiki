@@ -6,14 +6,12 @@ Ik kwam op een app die [Silverline](http://silverline.mobi/sv-inthehome-apps/) h
 <img src="https://user-images.githubusercontent.com/94179710/158051760-1cddbf0e-8a33-4de7-8b1f-7c706745afce.png" width="240" height="auto"/>
 <img src="https://user-images.githubusercontent.com/94179710/158051763-9ee9c009-1e09-4f5a-b2d4-5721226a7d42.png" width="235" height="auto"/>
 
-bron: [Silverline](http://silverline.mobi/sv-inthehome-apps/)
 
 ### Ibooks
 Ook deze app heeft een simpele interface. Ouderen lezen vaak meer dan jongeren en gebruiken deze app waarschijnlijk vaker. Het is een standaard app van Apple maar de interface is erg gebruikersvriendelijk. Het is overzichtelijk en makkelijk te begrijpen.
 
 <img src="https://user-images.githubusercontent.com/94179710/158052325-40692656-c448-41e1-82de-5a20d96ec70d.jpeg" width="600" height="auto"/>
 
-bron: [Fonearena](https://www.fonearena.com/blog/255736/apple-books-ibooks-ios-12.html)
 
 ## Conclusie
 Na dit onderzoek ben ik tot de conclusie gekomen dat:
@@ -24,6 +22,10 @@ Na dit onderzoek ben ik tot de conclusie gekomen dat:
 * Laat de details zo veel mogelijk weg
 
 Deze punten neem ik verder mee in het proces van mijn concept.
+
+### Bronnen
+* Interface schermen [Silverline](http://silverline.mobi/sv-inthehome-apps/)
+* Interface schermen [Fonearena](https://www.fonearena.com/blog/255736/apple-books-ibooks-ios-12.html)
 
 ***
 
