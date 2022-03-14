@@ -19,12 +19,15 @@
 * [🗿 Coding standards](https://github.com/sharonvopzeeland/blok_tech/wiki/standards)
 * [❌ Linters](https://github.com/sharonvopzeeland/blok_tech/wiki/linters)
 * [🔎 Deployment](https://github.com/sharonvopzeeland/blok_tech/wiki/deployment)
-* [Build Tools](https://github.com/sharonvopzeeland/blok_tech/wiki/build)
+* [🦾 Build Tools](https://github.com/sharonvopzeeland/blok_tech/wiki/build)
 
 ## Server-side
 * [👷‍♀️ Templating engine](https://github.com/sharonvopzeeland/blok_tech/wiki/templating)
-* [Database structure](https://github.com/sharonvopzeeland/blok_tech/wiki/database)
+* [🏟 Database structure](https://github.com/sharonvopzeeland/blok_tech/wiki/database)
 
 ## Client-side
-* [JavaScript concepts](https://github.com/sharonvopzeeland/blok_tech/wiki/javascript)
-* [Component](https://github.com/sharonvopzeeland/blok_tech/wiki/component)
+* [👩‍💻 JavaScript concepts](https://github.com/sharonvopzeeland/blok_tech/wiki/javascript)
+* [🔐 Component](https://github.com/sharonvopzeeland/blok_tech/wiki/component)
+
+## Meta
+* [🗣 Feedback](https://github.com/sharonvopzeeland/blok_tech/wiki/feedback)
