@@ -7,6 +7,7 @@ Je begint natuurlijk met het installeren van een aantal packages. Ik heb gulp, g
 ![Schermafbeelding 2022-03-14 om 7 54 33 PM](https://user-images.githubusercontent.com/94179710/158241407-c94beb80-1d54-415c-889c-3e9f063ae85c.png)
 
 Ik zal wat meer uitleg geven over wat de packages doen. Want ik heb niet alleen gulp geïnstalleerd maar ook packages om mijn uiteindelijke css-bestand niet te groot te maken maar klein houdt.
+
 **gulp:** de basis om te beginnen, hier kan je de `gulp.task` code schrijven
 
 **gulp-concat & gulp-cleancss:** deze packages maken uiteindelijk de 'minified' css-bestand zoals dat heet. Samen met Bram heb ik dit geïnstalleerd en dat ging verbazingwekkend makkelijk. Misschien omdat Robert al had geholpen met een goede code from scratch op te zetten. Wat er gebeurt is dat al mijn .css bestanden gemerged worden tot 1 bestand en alles wordt achter elkaar neergezet. Dat scheelt dus super veel regels code! Daardoor wordt de render tijd sneller.
