@@ -19,6 +19,7 @@
 * [🗿 Coding standards](https://github.com/sharonvopzeeland/blok_tech/wiki/standards)
 * [❌ Linters](https://github.com/sharonvopzeeland/blok_tech/wiki/linters)
 * [🔎 Deployment](https://github.com/sharonvopzeeland/blok_tech/wiki/deployment)
+* [Build Tools](https://github.com/sharonvopzeeland/blok_tech/wiki/build)
 
 ## Server-side
 * [👷‍♀️ Templating engine](https://github.com/sharonvopzeeland/blok_tech/wiki/templating)
