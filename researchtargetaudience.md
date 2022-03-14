@@ -13,7 +13,7 @@ Ook deze app heeft een simpele interface. Ouderen lezen vaak meer dan jongeren e
 <img src="https://user-images.githubusercontent.com/94179710/158052325-40692656-c448-41e1-82de-5a20d96ec70d.jpeg" width="600" height="auto"/>
 
 
-## Conclusie
+### Conclusie
 Na dit onderzoek ben ik tot de conclusie gekomen dat:
 * Een simpele interface gebruiken
 * Niet veel heftige kleuren
