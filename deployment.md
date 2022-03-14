@@ -13,6 +13,9 @@ Heroku is een hosting service, deze maakt het gemakkelijk om jouw website toegan
 
 Ik ga dus Heroku gebruiken, ik heb ook rondgevraagd bij andere klasgenoten en ook zij gaan dit gebruiken. Dan kunnen we elkaar ook nog helpen!
 
+> Uiteindelijk een dikke error gekregen die Robert gefixd heeft bij Heroku, maar verder is de interface en gebruik super handig!
+
+
 ### DigitialOcean
 Ook DigitalOcean is een hosting service, hier zit wel een prijs aan en is lastiger te begrijpen.
 **Voordelen:**
@@ -22,7 +25,6 @@ Ook DigitalOcean is een hosting service, hier zit wel een prijs aan en is lastig
 * Kost geld
 * Moeilijker te begrijpen
 
-> Uiteindelijk een dikke error gekregen die Robert gefixd heeft bij Heroku, maar verder is de interface en gebruik super handig!
 
 ### Bronnen:
 https://www.capterra.nl/reviews/158191/heroku
