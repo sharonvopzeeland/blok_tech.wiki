@@ -22,6 +22,8 @@ Ook DigitalOcean is een hosting service, hier zit wel een prijs aan en is lastig
 * Kost geld
 * Moeilijker te begrijpen
 
+> Uiteindelijk een dikke error gekregen die Robert gefixd heeft bij Heroku, maar verder is de interface en gebruik super handig!
+
 ### Bronnen:
 https://www.capterra.nl/reviews/158191/heroku
 
