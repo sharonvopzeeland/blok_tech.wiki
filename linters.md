@@ -7,5 +7,6 @@ Ik heb via een extensie in mijn Visual Studio Code ESLint gedownload, dit heb ik
 ![Schermafbeelding 2022-03-13 om 9 11 09 PM](https://user-images.githubusercontent.com/94179710/158077240-14d834d2-b1a5-44e1-89ea-9b569e77104a.png)
 
 ### JSHint
-Ik heb ook gekeken naar een andere linter, namelijk JSHint. Ik kwam er al snel achter dat je voor JShint veel minder customisable was en dat hield me tegen.
+Ik heb ook gekeken naar een andere linter, namelijk JSHint. Ik kwam er al snel achter dat je voor JShint veel minder customisable was en dat hield me tegen. Daarnaast heb ik een artikel gelezen waar de 2 (JShint en ESLint) vergeleken met elkaar werden en ESLint heeft me meer overtuigd.
+[Artikel JSHint vs ESLint](https://www.slant.co/versus/8627/8628/~jshint_vs_eslint)
 
