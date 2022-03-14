@@ -27,8 +27,3 @@
 ## Client-side
 * [JavaScript concepts](https://github.com/sharonvopzeeland/blok_tech/wiki/javascript)
 * [Component](https://github.com/sharonvopzeeland/blok_tech/wiki/component)
-
-## Meta 
-* [Feedback](https://github.com/sharonvopzeeland/blok_tech/wiki/feedback)
-* [Progress](https://github.com/sharonvopzeeland/blok_tech/wiki/progress)
-* [Resources](https://github.com/sharonvopzeeland/blok_tech/wiki/resources)
