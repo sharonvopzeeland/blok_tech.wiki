@@ -12,10 +12,12 @@ _Ik zie nog niks in je wiki, dus probeer hier deze week al wat aan toe te voegen
 
 _Je bent goed op weg, ga zo door :)_
 
+
 ### Week 2
 Deze week ging al wat beter, ik had ook wat meer op Github staan
 
 _Hi Sharon, volgens mij is ondertussen het kwartje (al wat meer) gevallen! Ziet er goed uit hoor, je hebt een mooie basis staan en de opdrachten goed uitgevoerd. Stuur me een berichtje als je ergens verder hulp bij nodig hebt en ga vooral zo door._
+
 
 ### Week 3
 Nu kwamen er meer nieuwe en moeilijke dingen bij kijken en liep het niet lekker met m'n wiki.
