@@ -4,5 +4,12 @@ In een database kan je gegevens ophalen en inzetten. Je kan verschillende collec
 ### Collectie
 Ik heb dus een collectie 'profielen gemaakt, hierin staan een aantal gegevens van verschillende mensen die ik zelf bedacht heb. In zo'n collectie kan je een .JSON bestand uploaden met daarin de gegevens. Ik heb image, naam, email, leeftijd, hobby en omgeving. Zo ziet een zo'n profiel eruit:
 
-![Schermafbeelding 2022-03-14 om 8 26 23 PM](https://user-images.githubusercontent.com/94179710/158246261-8cf46e3b-a6a0-4905-9942-9dadf03e0db9.png)
+`{`
+    `"url": "jopie.jpeg",`
+    `"naam": "Jopie",`
+    `"email": "jopie123@gmail.com",`
+    `"leeftijd": 81,`
+    `"hobby": "Puzzelen",`
+    `"omgeving": "Noord-Holland"`
+  `}`
 
