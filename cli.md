@@ -6,6 +6,7 @@ Naast een CLI heb je ook een GUI, dat is een Graphical User Interface. Dit maakt
 Hier een lijstje commands die ik gebruikt heb tijdens dit project:
 * `cd` -> 'change directory' is het letterlijk, hiermee zoek je in je mappen/files
 * `cd ..` -> om een stapje terug te doen in je folders
+* `pwd` -> kijken waar je nu bent
 * `ls -ls` -> je krijgt een lijst met alle files en folders die er in die directory is met alle details
 * `touch` -> aanmaken van een nieuwe file
 * `mkdir` -> aanmaken van een nieuwe folder
