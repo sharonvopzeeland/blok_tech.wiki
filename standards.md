@@ -1,4 +1,4 @@
-# Coding Standards
+# 🗿 Coding Standards
 Code ziet er op het eerste oog lastig uit en geeft veel informatie weer. Om 'clean' code te schrijven zijn er een aantal regeltjes/hulpmiddelen die daarmee helpen. Denk bijvoorbeeld aan formatters en linters. 
 
 ### Belangrijke standaarden
