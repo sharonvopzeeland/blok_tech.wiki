@@ -25,7 +25,7 @@ Deze punten neem ik verder mee in het proces van mijn concept.
 
 ### Bronnen
 * Interface schermen [Silverline](http://silverline.mobi/sv-inthehome-apps/)
-* Interface schermen [Fonearena](https://www.fonearena.com/blog/255736/apple-books-ibooks-ios-12.html)
+* Interface schermen [Ibooks](https://www.fonearena.com/blog/255736/apple-books-ibooks-ios-12.html)
 
 ***
 
