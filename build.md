@@ -1,4 +1,4 @@
-# Build Tools
+# 🦾 Build Tools
 In vorige projecten waarbij ik HTML/CSS/JS schreef, had ik vaak lange en onoverzichtelijke css-bestanden. Bij dit project leerden we over build tools. Een voorbeeld van een build tool is een bundler. Een bundler zorgt ervoor dat meerdere bestanden 1 bestand wordt, hierdoor heb je dus meerdere bestanden met minder code. Dat vind ik super fijn werken en krijg ik rust van in mijn hoofd dus heb ik besloten om **gulp** te gaan gebruiken! Ik had hier nog geen ervaring mee maar ik heb hulp gehad van docent Robert en medestudent Bram Tersteeg. Samen zijn we eruit gekomen!
 
 ### Het begin
