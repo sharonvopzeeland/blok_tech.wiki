@@ -11,6 +11,15 @@ Ik gebruik de volgende extensies:
 * Live Server -- hiermee kan je als je een file gesaved gelijk de verandering zien in de broswer. Voor dit project hebben we het niet nodig gehad want we gebruikten localhost en met `npm start` ging de server ook 'live'
 * Rainglow -- Hier heb ik extra kleurenthema's tot mijn beschikking.
 
+### Prettier (formatter)
+Ik heb aan het eind bij al m'n css-bestanden prettier gebruikt. Om alle overbodige enters en tabs op te schonen. Hier een voorbeeld van before  en after:
+
+![Schermafbeelding 2022-03-15 om 9 24 12 AM](https://user-images.githubusercontent.com/94179710/158336682-6a904814-63b8-4413-9723-507ef3e7cbca.png) **Before**
+
+
+![Schermafbeelding 2022-03-15 om 9 24 21 AM](https://user-images.githubusercontent.com/94179710/158336722-9b86bf67-42d7-41cb-95fa-b350c9ee1e31.png) **After**
+
+
 ### Mijn editor
 Zo ziet mijn editor er nu uit:
 ![Schermafbeelding 2022-03-13 om 11 50 53 AM](https://user-images.githubusercontent.com/94179710/158056088-0dc2697e-fe60-4eaa-adaf-94ed8b1c5df9.png)
