@@ -1,4 +1,4 @@
-# Templating Engine
+# 👷‍♀️ Templating Engine
 Een uitvinding die ik eerder wilde weten! Om superhandig en superlui tijd te besparen en code niet meer opnieuw te hoeven schrijven kun je gebruik maken van een template engine. En de mogelijkheden zijn eindeloos. Ik heb gekeken naar Pug, Handlebars en Ejs. Uiteindelijk met de laatste gegaan.
 
 ### Pug
