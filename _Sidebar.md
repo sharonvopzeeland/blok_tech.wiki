@@ -6,11 +6,6 @@
 * [📱 Interface](https://github.com/sharonvopzeeland/blok_tech/wiki/interface)
 * [👩‍🎨 Design & Styling](https://github.com/sharonvopzeeland/blok_tech/wiki/design)
 
-## Recap
-* [⛅️ Week 1](https://github.com/sharonvopzeeland/blok_tech/wiki/week1)
-* [🌥 Week 2](https://github.com/sharonvopzeeland/blok_tech/wiki/week2)
-* [☁️ Week 3](https://github.com/sharonvopzeeland/blok_tech/wiki/week3)
-* [🌧 Week 4](https://github.com/sharonvopzeeland/blok_tech/wiki/week4)
 
 ## Configuration
 * [🤖 Version Control](https://github.com/sharonvopzeeland/blok_tech/wiki/git)
