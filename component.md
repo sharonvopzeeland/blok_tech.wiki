@@ -21,5 +21,40 @@ Mijn API geeft een lijst van alle steden in een bepaalde provincie van Nederland
 Dat werkt met de volgende code:
 
 **HTML**
+```
+
+```
 
 **JS**
+```
+
+```
+
+### Slider & buttons
+In mijn app toon ik een lijstje met matches, ik heb er eerst voor gezorgd dat je er doorheen kon scrollen maar voor mijn progressive enhancement wilde ik ook dat je met knoppen erdoorheen kon klikken. Ik moest er dan wel voor zorgen dat als JS uitstaat, de knoppen of weggaan of disabled worden. Ik heb gekozen voor dat laatste. Als JS uitstaat worden de knoppen grijs en kan je er niet op klikken. Je kan dan wel nog gewoon scrollen door de lijst. Hiervoor heb ik een `element.classList.add` gebruikt om het scrollen goed werkend te krijgen. Als JS aanstaat kan je natuurlijk gebruik maken van de knoppen.
+
+Dat werkt met de volgende code:
+
+**HTML**
+```
+
+```
+
+**CSS**
+```
+
+```
+
+**JS**
+```
+
+```
+
+## Bronnen
+* 
+*
+*
+*
+*
+*
+*
