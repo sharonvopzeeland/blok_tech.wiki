@@ -37,6 +37,22 @@ De code:
 
 **JS**
 ```javascript
+// code voor apiURL (https://codepen.io/deannabosschert/pen/BaLwVEd?editors=0010) van Deanna (student-assistent), ze heeft me erg geholpen in hoe ik moet fetchen en met de API url info kan ophalen
+
+// code voor API documentation https://countrystatecity.in/docs/api/cities-by-state-country/ 
+const apiKey = 'UU91cms3ODF1NjFNdjNDTVhVQ0ZoeElpNmRWZU5pS2VXRTlnZ0pPbA=='
+const headers = new Headers();
+headers.append('X-CSCAPI-KEY', apiKey);
+const requestOptions = {
+    method: 'get',
+    headers: headers,
+    redirect: 'follow'
+};
+
+
+// verwijder 'hidden' als js aanstaat, dit moet meteen gebeuren dus bovenaan
+document.getElementById('city').removeAttribute('hidden');
+
 // verander de steden naar de steden van de geselecteerde provincie
 function changeValue(event) {
     console.log(event)
