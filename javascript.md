@@ -89,8 +89,6 @@ function cleanData(data) {
         }
         return lessData
     })
-
-
     return fieldApi
 }
 
@@ -111,8 +109,8 @@ function showInForm(data) {
 ```
 
 ## Bronnen
-*
-*
-*
-*
-*
+* [Codepen van Deanna](https://codepen.io/deannabosschert/pen/BaLwVEd?editors=0010)
+* [Github documentatie van API ](https://github.com/dr5hn/countries-states-cities-database)
+* [Documentatie API eigen site](https://countrystatecity.in/docs/api/cities-by-state-country/)
+* [Nog een codepen van Deanna](https://codepen.io/deannabosschert/pen/BaLwVEd)
+
