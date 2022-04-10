@@ -187,4 +187,5 @@ back.addEventListener('click', () => {
 * [set/remove.Attribute JS](https://www.javascripttutorial.net/javascript-dom/javascript-setattribute/#:~:text=JavaScript%20setAttribute()%20example&text=How%20it%20works%3A,button%2C%20it%20will%20do%20nothing.) & [MDN remove.Attribute](https://developer.mozilla.org/en-US/docs/Web/API/Element/removeAttribute)
 * [noscript tag HTML](https://mkyong.com/javascript/display-different-content-if-javascript-is-disabled/)
 * [MDN classList.add](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
-* 
+* [Tessa's (student) github, caroussel inspo](https://github.com/TessaFlorance/Blok-tech)
+* [Sanne's (docent) site, caroussel inspo](https://www.sinds1971.nl/fed/bolletjes/index.html)
