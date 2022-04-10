@@ -5,7 +5,7 @@ Als API heb ik een third party API gebruikt. Ik heb dit onderdeel flink lopen ui
 
 Ik begon met de basis code die ik van de website gekregen had en het aanvragen van de API-KEy. Die kreeg ik na 2 dagen.
 
-```
+```javascript
 var headers = new Headers();
 headers.append("X-CSCAPI-KEY", "API_KEY");
 
