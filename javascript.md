@@ -27,12 +27,70 @@ Met Deanna heb ik de structuur opgezet, welke functies heb ik nodig? Wanneer moe
 De code:
 
 **HTML**
-```
-
+```html
+ <label for="city">Plaatsnaam:</label> 
+ <!-- hier komt de API data in option tags te staan gebasseerd op welke provincie hierboven geselecteerd is -->
+ <select name="city" id="city" disabled hidden>
+ <!-- hier komen die option tags -->
+ </select>
 ```
 
 **JS**
-```
+```javascript
+// verander de steden naar de steden van de geselecteerde provincie
+function changeValue(event) {
+    console.log(event)
+    
+    // event.target.value selecteert de value van de geselecteerde provincie
+    const pickedState = event.target.value
+    document.getElementById('city').disabled = false
+
+    // API URL 
+    const beginURL = ' https://api.countrystatecity.in/v1'
+    const country = 'NL'
+    const state = pickedState
+    const apiURL = `${beginURL}/countries/${country}/states/${state}/cities`
+    
+    //fetchen
+    fetch(apiURL, requestOptions) // fetch data van API
+        .then(response => response.json()) // verander de data in een JSON bestand
+        .then(data => cleanData(data)) // stuur de data naar de functie cleanData
+        .then(option => showInForm(option)) 
+        .catch(error => console.log('error', error)); // als er een error is, stuur dat naar de console
+}
+
+// voer de functie uit op de goede plek
+const province = document.getElementById('province');
+console.log(province)
+province.addEventListener('change', changeValue)
+
+// maak een selectie van alle code die je kan ophalen naar alleen de naam van de steden met een map()
+function cleanData(data) {
+    console.log(data)
+    const fieldApi = data.map(function (data) {
+        const lessData = {
+            city: data.name
+        }
+        return lessData
+    })
+
+
+    return fieldApi
+}
+
+// plaats de data van de API in een option tag die je hier aan maakt, maak het weer leeg als de gebruiker een andere provincie selecteerd
+function showInForm(data) {
+    const city = document.getElementById("city")
+   
+    city.innerHTML = ``
+
+    return data.map(data => {
+        city.innerHTML +=
+        `
+        <option value="">${data.city}</option>
+        `
+    })
+}
 
 ```
 
