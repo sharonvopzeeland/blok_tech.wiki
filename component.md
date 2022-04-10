@@ -52,9 +52,6 @@ gulp.task('start', (done) => (
 
 gulp.task('default', gulp.parallel('css', 'js', 'start', 'watch'))
 
-
-
-
 ```
 
 ### API / form
@@ -63,13 +60,23 @@ Mijn API geeft een lijst van alle steden in een bepaalde provincie van Nederland
 Dat werkt met de volgende code:
 
 **HTML**
-```
+```html
+ <label for="city">Plaatsnaam:</label> 
+ <!-- hier komt de API data in option tags te staan gebasseerd op welke provincie hierboven geselecteerd is -->
+ <select name="city" id="city" disabled hidden>
+     <!-- hier komen die option tags -->
+ </select>
 
+ <!-- als er js aanstaat wordt dit NIET laten zien -->
+ <noscript>
+     <input type="text" id="cityText">
+ </noscript>
 ```
 
 **JS**
-```
-
+```javascript
+// verwijder 'hidden' als js aanstaat, dit moet meteen gebeuren dus bovenaan
+document.getElementById('city').removeAttribute('hidden');
 ```
 
 ### Slider & buttons
@@ -78,18 +85,100 @@ In mijn app toon ik een lijstje met matches, ik heb er eerst voor gezorgd dat je
 Dat werkt met de volgende code:
 
 **HTML**
-```
+```html
+<section class="caroussel">
+            <h1>Jouw matches</h1>
+            <h2>scroll voor meer</h2>
+            
+                <ul class="disabledJS">
+                    <% profielen.forEach(function(profiel) { %>
+                        <li>
+                            <img src="images/<%= profiel.url %>" alt="Profielfoto">
+                            <p><%= profiel.naam %>, <%= profiel.leeftijd %></p>
+                            <p>Hobby: <%= profiel.hobby %></p>
+                            <p>Omgeving: <%= profiel.omgeving %></p>  
+                        </li>
+                    <% }) %>
+                </ul> 
+        </section>
 
+        <section class="button-container">
+            <button id="back" disabled><</button>
+            <button id="next" disabled>></button>
+        </section>
 ```
 
 **CSS**
-```
+```css
+.caroussel {
+  overflow: scroll;
+  scroll-snap-type: x mandatory;
+}
+
+.caroussel ul {
+  display: flex;
+
+  margin: 2em;
+  padding: 0;
+
+  list-style: none;
+  transition: ease-out .7s;
+}
+
+.disabledJS {
+  display: flex;
+
+  margin: 2em;
+  padding: 0;
+
+  list-style: none;
+  overflow: scroll;
+  scroll-snap-type: x mandatory;
+}
+
+.caroussel ul li {
+  display: block;
+  flex-shrink: 0;
+  position: relative;
+  
+  margin-right: 1em;
+  width: 100%;
+  
+  background-color: var(--second-color-orange);
+  border-radius: 2em;
+  
+  scroll-snap-align: center;
+}
 
 ```
 
 **JS**
-```
+```javascript
+const carousselUl = document.querySelector('.caroussel ul');
+const carousselLi = document.querySelectorAll('.caroussel li');
 
+const back = document.querySelector('#back');
+const next = document.querySelector('#next');
+
+// hoeveel de counter moet verschuiven geef je aan met de size
+let counter = 0;
+const size = carousselLi[0].clientWidth;
+
+next.removeAttribute('disabled');
+back.removeAttribute('disabled');
+carousselUl.classList.remove('disabledJS')
+
+
+
+next.addEventListener('click', () => {
+    counter++;
+    carousselUl.style.transform = 'translateX(' + (-size * counter) + 'px)';
+});
+
+back.addEventListener('click', () => {
+    counter--;
+    carousselUl.style.transform = 'translateX(' + (-size * counter) + 'px)';
+});
 ```
 
 ## Bronnen
