@@ -88,7 +88,7 @@ Dat werkt met de volgende code:
 
 **HTML**
 ```html
-<section class="caroussel">
+        <section class="caroussel">
             <h1>Jouw matches</h1>
             <h2>scroll voor meer</h2>
             
