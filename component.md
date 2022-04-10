@@ -1,5 +1,25 @@
 # 🔐 Component
-### Progressive Enhancement
-Ik heb tot zover nog geen echte JS gebruikt alleen voor mijn server.js en gulpfile.js. Ik ben van plan dit voor mijn progressive enhancement te gaan gebruiken. Ik kan nu door mijn lijst met profielen swipen maar dit moet ook kunnen door op knopjes te drukken.
+## Progressive Enhancement
+Als Progressive Enhancement heb ik voor een aantal kleine dingen en een wat grotere gekozen. Ik progressive enhance een klein beetje met mijn gulp file en voor mijn api heb ik ook een kleins stukje enhanced om mijn formulier gewoon te laten werken als JS uit staat. Mijn grotere deel voor mijn PE is dat ik en kan scrollen door een lijst (CSS) als JS uit staat en op knoppen kan klikken als JS aan staat.
 
-Dit moet ik nog verder uitwerken
+### Gulp 
+Gulp is een bundler en bundelt bestanden tot 1 bestand. Dat heb ik gedaan voor zowel mijn CSS bestanden als JS bestanden. Ik gebruikte daarnaast nog een cleanCSS package en autoprefixer die voor een klein beetje progressive enhancement zorgen. 
+
+CleanCSS is een minfier. Als alle CSS bestanden gebundled zijn in de `style.min.css` bestand, gaat cleanCSS erover en zet alles achterelkaar. Dan heb je inplaats van 3000 regels code, 1 hele lange. Hierdoor is de render tijd sneller en gebruiksvriendelijker. De pagina zal sneller laden.
+
+Autoprefixer is een package die automatisch regels code toevoegd als `-webkit-box-sizing: border box;`. Dit doet autoprefixer voor meerdere verschillende browsers en versies van die broswers. Daardoor is mijn site veel toegankelijker en draagt dit ook bij aan een stukje progressive enhancement
+
+De gehele gulpcode:
+
+```
+
+```
+
+### API / form
+Mijn API geeft een lijst van alle steden in een bepaalde provincie van Nederland. Dat hangt af welke provincie de gebruiker selecteerd. Als JS aanstaat zullen deze steden automatisch inladen nadat er een provincie gekozen is. Als JS uitstaat zal de code niet werken en dus zal er niks gebeuren. Om de gebruiker niet te verwarren heb ik ervoor gezorgd dat er een ander invulveld komt als JS uitstaat die gewoon met HTML werkt. Het is een tekst veld waar de gebruiker zelf de stad waarin deze woont kan invullen.
+
+Dat werkt met de volgende code:
+
+**HTML**
+
+**JS**
